@@ -12,10 +12,8 @@ At the moment the theme doesn't support the dock effect. I've developed an alter
 
 Archaius has the following options:
 
-* Logo : You can put your logo using this options, there is just an space to put the URL of the image, you cannot upload the image in this space, but you can upload the image in your moodle  (or somewhere else) and put the URL in this space. The change will be reflected without the necessity of purge moodle cache.
+* **Logo** : You can put your logo using this options, there is just an space to put the URL of the image, you cannot upload the image in this space, but you can upload the image in your moodle  (or somewhere else) and put the URL in this space. The change will be reflected without the necessity of purge moodle cache. The logo has the restriction of 110px of height, if your image is larger than 110px, the theme will force the height of 110px.
 
-The logo has the restriction of 110px of height, if your image is larger than 110px, the theme will force the height of 110px.
+* **Footnote** : You can add whatever is allowed by the TinyMCE editor and it will be added in the footer of your moodle. 
 
-* Footnote : You can add whatever is allowed by the TinyMCE editor and it will be added in the footer of your moodle. 
-
-* Background color : You can choose the color of the body.
+* **Background color** : You can choose the color of the body.
