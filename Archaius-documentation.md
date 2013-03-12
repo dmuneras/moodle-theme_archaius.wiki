@@ -16,4 +16,6 @@ Archaius has the following options:
 
 The logo has the restriction of 110px of height, if your image is larger than 110px, the theme will force the height of 110px.
 
-* 
+* Footnote : You can add whatever is allowed by the TinyMCE editor and it will be added in the footer of your moodle. 
+
+* Background color : You can choose the color of the body.
