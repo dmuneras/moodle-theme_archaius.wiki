@@ -6,4 +6,14 @@ The blocks are show using tabs effect, that means that you only are going to see
 
 ## Dock
 
-At the moment the theme doesn't support the dock effect. I've developed an alternative way to hide the blocks, it let the user use all the screen to see the content of the course.
+At the moment the theme doesn't support the dock effect. I've developed an alternative way to hide the blocks, it let the user use all the screen to see the content of the course. Anyway I want to integrate the dock effect, I am working on it.
+
+## Settings page
+
+Archaius has the following options:
+
+* Logo : You can put your logo using this options, there is just an space to put the URL of the image, you cannot upload the image in this space, but you can upload the image in your moodle  (or somewhere else) and put the URL in this space. The change will be reflected without the necessity of purge moodle cache.
+
+The logo has the restriction of 110px of height, if your image is larger than 110px, the theme will force the height of 110px.
+
+* 
