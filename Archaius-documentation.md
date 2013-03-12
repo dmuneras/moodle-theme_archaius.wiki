@@ -17,3 +17,10 @@ Archaius has the following options:
 * **Footnote** : You can add whatever is allowed by the TinyMCE editor and it will be added in the footer of your moodle. 
 
 * **Background color** : You can choose the color of the body.
+* **Header and Footer color**
+* **Tabs color**
+* **Color of the current block tab**
+* **Color of the current item of custom menu**
+* **Custom CSS**
+* **Collapsible Topics effect**
+* **Javascript**
