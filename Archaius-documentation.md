@@ -18,8 +18,8 @@ Archaius has the following options:
 * **Color of the current block tab**
 * **Color of the current item of custom menu**
 * **Custom CSS**
-* **Collapsible Topics effect**
-* **Javascript**
+* **Collapsible Topics effect** : Activate or desactivate the collapsible effect for course with topics format. 
+* **Javascript** : Add custom javascript to your moodle. jQuery is available.
 
 ## Dock
 
