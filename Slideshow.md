@@ -47,7 +47,11 @@ As you can see the options to manage the slides are there, you can edit, delete 
 If you still having problems to use slideshow you can see this short [Video](http://dmuneras.webfactional.com/lectures/images/slideshow/playingWithSlides.swf) , maybe it could help you a bit.
 
 
+<a name="bug"/>
+## Bug
 
+If you are using blocks in **region-center-pre** it is necessary that you put a CSS rule in custom css option (it is available in Archaius settings page: Administration -> Appearance -> themes -> Archaius ) to specify the min-height of **home-page**, which is the slideshow container.
 
+> #home-page{ min-height: 350px;} ---> set the height in pixels you need.
 
 
