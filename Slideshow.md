@@ -1,7 +1,4 @@
-# Slideshow
-
-## Table of contents
-
+##### Table of contents
 [How to use it](#howto) 
 [To improve](#improve) 
 [Video](#video) 
@@ -43,9 +40,7 @@ As you can see the options to manage the slides are there, you can edit, delete 
 <a name="video"/>
 ## Video
 
-If you still having problems to use slideshow you can see this short video, maybe it could help you a bit.
-
-![video](http://dmuneras.webfactional.com/lectures/images/slideshow/playingWithSlides.swf)
+If you still having problems to use slideshow you can see this short [Video](http://dmuneras.webfactional.com/lectures/images/slideshow/playingWithSlides.swf) , maybe it could help you a bit.
 
 
 
