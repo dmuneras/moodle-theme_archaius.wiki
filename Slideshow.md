@@ -2,6 +2,7 @@
 * [How to use it](#howto) 
 * [To improve](#improve) 
 * [Video](#video) 
+* [Bug](#bug)
 
 <a name="howto"/>
 ## How to use it
