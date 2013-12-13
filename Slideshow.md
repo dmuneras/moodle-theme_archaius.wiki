@@ -36,7 +36,7 @@ As you can see the options to manage the slides are there, you can edit, delete 
 <a name="improve"/>
 ## To improve
 
-* I am working on improve the form validations.
+* Better form validations.
 * Improve stylesheets to build a waterproof slideshow.
 
 ***
