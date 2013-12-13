@@ -39,7 +39,7 @@ As you can see the options to manage the slides are there, you can edit, delete 
 
 * Better form validations.
 * Improve stylesheets to build a waterproof slideshow.
-
+* Solve bug related to region-center-pre.
 ***
 
 <a name="video"/>
@@ -53,6 +53,7 @@ If you still having problems to use slideshow you can see this short [Video](htt
 
 If you are using blocks in **region-center-pre** it is necessary that you put a CSS rule in custom css option (it is available in Archaius settings page: Administration -> Appearance -> themes -> Archaius ) to specify the min-height of **home-page**, which is the slideshow container.
 
-> #home-page{ min-height: 350px;} ---> set the height in pixels you need.
+`#home-page{ min-height: 350px;}` 
 
+---> set the height in pixels you need.
 
