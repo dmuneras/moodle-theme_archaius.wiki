@@ -1,7 +1,7 @@
 ##### Table of contents
-[How to use it](#howto) 
-[To improve](#improve) 
-[Video](#video) 
+* [How to use it](#howto) 
+* [To improve](#improve) 
+* [Video](#video) 
 
 <a name="howto"/>
 ## How to use it
@@ -31,11 +31,15 @@ If you click **Settings**
 
 As you can see the options to manage the slides are there, you can edit, delete and create slides (as you want).
 
+***
+
 <a name="improve"/>
 ## To improve
 
 * I am working on improve the form validations.
 * Improve stylesheets to build a waterproof slideshow.
+
+***
 
 <a name="video"/>
 ## Video
