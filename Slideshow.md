@@ -53,7 +53,12 @@ If you still having problems to use slideshow you can see this short [Video](htt
 
 If you are using blocks in **region-center-pre** it is necessary that you put a CSS rule in custom css option (it is available in Archaius settings page: Administration -> Appearance -> themes -> Archaius ) to specify the min-height of **home-page**, which is the slideshow container.
 
-`#home-page{ min-height: 350px;}` 
+`#region-center-pre,
+#reion-center-post{
+    clear:both;
+}` 
 
----> set the height in pixels you need.
+Everything is going to be OK in next version.
+
+
 
