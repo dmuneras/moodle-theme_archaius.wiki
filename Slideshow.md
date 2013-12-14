@@ -37,9 +37,9 @@ As you can see the options to manage the slides are there, you can edit, delete 
 <a name="improve"/>
 ## To improve
 
-* Better form validations.
+* Better form validations -> Done!
 * Improve stylesheets to build a waterproof slideshow.
-* Solve bug related to region-center-pre.
+* Solve bug related to region-center-pre -> Done!
 ***
 
 <a name="video"/>
