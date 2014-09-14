@@ -1,5 +1,9 @@
 # Archaius documentation
 
+##important
+
+If you can't find something here, go to my blog [dmuneras.com](dmuneras.com).There are a lot of good solutions for some problems people have reported.
+
 ## Blocks
 
 The blocks are show using tabs effect, that means that you only are going to see the current block, the other blocks are going to be hidden to avoid scroll down.
