@@ -1,4 +1,4 @@
-# Welcome to the moodle-theme_archaius wiki!
+# Archaius wiki!
 
 * [Archaius documentation](https://github.com/dmuneras/moodle-theme_archaius/wiki/Archaius-documentation)
 
